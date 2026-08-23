@@ -1,0 +1,12 @@
+Single-hop questions: 43
+Recall@1: 0.3953488372093023
+Recall@3: 0.6046511627906976
+Recall@5: 0.6976744186046512
+MRR: 0.5131782945736433
+Success rate: 0.6976744186046512
+
+Multi-evidence questions: 7
+Average evidence coverage: 0.6071428571428571
+Full coverage rate: 0.2857142857142857
+
+--> context might be missing 

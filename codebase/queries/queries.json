@@ -1,0 +1,600 @@
+[
+  {
+    "id": 1,
+    "question": "How is BinaryExpr represented in the AST?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "BinaryExpr definition"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "What information does AssignExpr store?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "AssignExpr definition"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "What information does FunctionExpr store?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "FunctionExpr definition"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "How is an identifier represented in the AST?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "IdentifierExpr definition"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "How is a numeric literal represented in the AST?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "NumberExpr definition"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "What fields are stored in a VariableDeclaration?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "VariableDeclaration definition"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What information does FunctionDeclaration store?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "FunctionDeclaration definition"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "What are the possible DataType values in the compiler?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "datatype.h",
+        "concept": "DataType enum"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "What fields does a Token contain?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "Token.h",
+        "concept": "Token class fields"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "What token type represents the assignment operator?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "Token.h",
+        "concept": "TokenType::Assign"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "What token types represent arithmetic operators?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "Token.h",
+        "concept": "arithmetic TokenType values"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "What token types represent logical operators?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "Token.h",
+        "concept": "logical TokenType values"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "How does the lexer recognize whether a character starts a new token?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "lexer.h",
+        "concept": "Is_newtoken"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "How does the lexer recognize numeric strings?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "lexer.h",
+        "concept": "Is_digit and Is_Numeric"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "How does the lexer convert an identifier or keyword into a token?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "lexer.h",
+        "concept": "Identify"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "How does the parser check whether it has reached the end of input?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::isAtEnd"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "question": "How does the parser look at the current token without consuming it?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::peek"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "question": "How does the parser consume a token only when it has the expected type?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::consume"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "question": "How does the symbol table insert a symbol?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "SymbolTable::insert"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "question": "How does the symbol table look up a symbol by name?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "SymbolTable::lookup"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "question": "How does the parser create a BinaryExpr for addition and subtraction?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::additive"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "question": "How does the parser handle multiplication, division, and modulo?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::multiplicative"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "question": "How does the parser handle logical OR expressions?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::logical_or"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "question": "How does the parser handle logical AND expressions?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::logical_and"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "question": "How does the parser create an AssignExpr?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::assignment"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "question": "How does the parser construct a function-call expression?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::functionexpression"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "question": "How does the parser convert a number token into a NumberExpr?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::primary NumberExpr construction"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "question": "How does the parser distinguish an identifier from a function call?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::primary identifier and function-call handling"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "question": "How does the semantic analyzer dispatch different expression types?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "SemanticAnalyzer::analyzeExpression"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "question": "How does the semantic analyzer determine the type of a binary expression?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "analyzeBinaryExpression"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "question": "How does the semantic analyzer validate an assignment expression?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "analyzeAssignExpression"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "question": "How does the semantic analyzer validate a function call?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "analyzeFunctionCallExpression"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "question": "How does the semantic analyzer resolve a variable identifier?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "analyzeIdentifierExpression"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "question": "How does the semantic analyzer create a variable symbol?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "analyzeVariableDeclaration and VariableSymbol"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "question": "How does the semantic analyzer manage nested scopes?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "beginScope and endScope"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "question": "How does the code generator dispatch different expression types?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "codegenerator.h",
+        "concept": "CodeGenerator::generateExpression"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "question": "How does the compiler generate LLVM code for a BinaryExpr?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "codegenerator.h",
+        "concept": "generateBinaryExpression"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "question": "How does the compiler generate LLVM code for an assignment expression?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "codegenerator.h",
+        "concept": "generateAssignExpression"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "question": "How does the compiler generate LLVM code for an identifier expression?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "codegenerator.h",
+        "concept": "generateIdentifierExpression"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "question": "How does the compiler generate LLVM code for a numeric expression?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "codegenerator.h",
+        "concept": "generateNumberExpression"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "question": "How does the compiler implement logical AND for a BinaryExpr?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "codegenerator.h",
+        "concept": "generateAndBinaryExpression"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "question": "How does the compiler implement logical OR for a BinaryExpr?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "codegenerator.h",
+        "concept": "generateOrBinaryExpression"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "question": "How does the compiler generate LLVM code for a function call?",
+    "type": "single_hop",
+    "required_evidence": [
+      {
+        "file": "codegenerator.h",
+        "concept": "generateFunctionExpression"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "question": "How is a BinaryExpr created by the parser and later analyzed by the semantic analyzer?",
+    "type": "multi_evidence",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "BinaryExpr construction"
+      },
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "analyzeBinaryExpression"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "question": "How does an assignment move from parsing to semantic analysis?",
+    "type": "multi_evidence",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::assignment"
+      },
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "analyzeAssignExpression"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "question": "How does a function-call expression move from parsing to semantic analysis?",
+    "type": "multi_evidence",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "Parser::functionexpression"
+      },
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "analyzeFunctionCallExpression"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "question": "How does a variable declaration become a symbol in the compiler?",
+    "type": "multi_evidence",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "VariableDeclaration"
+      },
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "analyzeVariableDeclaration"
+      },
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "SymbolTable::insert"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "question": "How does a variable lookup work during semantic analysis?",
+    "type": "multi_evidence",
+    "required_evidence": [
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "SemanticAnalyzer::lookup"
+      },
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "SymbolTable::lookup"
+      },
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "VariableSymbol"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "question": "How does a binary expression move from parsing to LLVM code generation?",
+    "type": "multi_evidence",
+    "required_evidence": [
+      {
+        "file": "parser.h",
+        "concept": "BinaryExpr construction"
+      },
+      {
+        "file": "codegenerator.h",
+        "concept": "generateExpression"
+      },
+      {
+        "file": "codegenerator.h",
+        "concept": "generateBinaryExpression"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "question": "How does a function call move through the compiler from source tokens to generated LLVM code?",
+    "type": "multi_evidence",
+    "required_evidence": [
+      {
+        "file": "lexer.h",
+        "concept": "identifier and function-call tokenization"
+      },
+      {
+        "file": "parser.h",
+        "concept": "FunctionExpr construction"
+      },
+      {
+        "file": "semanticanalyzer.h",
+        "concept": "analyzeFunctionCallExpression"
+      },
+      {
+        "file": "codegenerator.h",
+        "concept": "generateFunctionExpression"
+      }
+    ]
+  }
+]

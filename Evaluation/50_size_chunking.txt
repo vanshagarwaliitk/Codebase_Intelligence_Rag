@@ -1,0 +1,13 @@
+Single-hop questions: 43
+Recall@1: 0.4883720930232558
+Recall@3: 0.627906976744186
+Recall@5: 0.7906976744186046
+MRR: 0.5926356589147286
+Success rate: 0.7209302325581395
+
+Multi-evidence questions: 7
+Average evidence coverage: 0.6428571428571429
+Full coverage rate: 0.5714285714285714
+
+
+few things are improved increased problem of fragmentation
